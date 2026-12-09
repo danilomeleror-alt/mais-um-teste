@@ -10,8 +10,11 @@ rl.question('Armazene um número nessa variável: ', (numero) =>{
     Number(numero);
 
     console.clear();
-
-    console.log(`O número armazenado é: ${numero}`);
+    if (NaN(numero)){
+        console.log('O valor digitado não é um número válido.');
+    } else {
+        console.log(`O número armazenado é: ${numero}`);
+    }
 
     rl.close();
 })
